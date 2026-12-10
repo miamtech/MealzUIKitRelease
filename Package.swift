@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MealzUIKit",
-            url: "https://github.com/miamtech/MealzUIKitRelease/releases/download/1.1.0-rc.1/MealzUIKit.zip",
-            checksum: "8e48038bbfd9f9ba6544c0b2102428f2df6a39e6788c0b0c794d20ddcbaefbe3"
+            url: "https://github.com/miamtech/MealzUIKitRelease/raw/refs/tags/0.3.5/MealzUIKit.zip",
+            checksum: "6787468a2016eb6044ce004ed8f902d51f70f74ba434bb98c664f4760afdf775"
         )
     ]
 )
