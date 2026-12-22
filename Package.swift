@@ -7,7 +7,7 @@ let package = Package(
     name: "MealzUIKit",
     defaultLocalization: "fr",
     platforms: [
-        .iOS(.v12),
+        .iOS(.v15),
         ],
     products: [
         .library(name: "MealzUIKit", targets: ["MealzUIKit"])
@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MealzUIKit",
-            url: "https://github.com/miamtech/MealzUIKitRelease/releases/download/1.0.1/MealzUIKit.zip",
-            checksum: "20e74c55d75b700d6fdc334a14f4493a7aecede25ab7370d11788aefa31ef8e9"
+            url: "https://github.com/miamtech/MealzUIKitRelease/releases/download/1.1.0-rc.2/MealzUIKit.zip",
+            checksum: "728dad169fb999881601cc72a16e5a6bda5ae9f5354077eeb31fb22e65d41d8b"
         )
     ]
 )
